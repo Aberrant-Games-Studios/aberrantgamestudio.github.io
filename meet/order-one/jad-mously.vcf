@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Mously;Jad;;;
+FN:Jad Mously
+ORG:Aberrant Games Studio
+TITLE:CEO & Co-Founder
+TEL;TYPE=CELL,VOICE:+971586688738
+EMAIL;TYPE=WORK:jakemeller199@gmail.com
+URL:https://www.aberrantgamestudio.com/
+item1.URL:https://wa.me/16134851890
+item1.X-ABLabel:WhatsApp
+item2.URL:https://www.linkedin.com/in/jadmously/
+item2.X-ABLabel:LinkedIn
+NOTE:WhatsApp only: +1 (613) 485-1890
+END:VCARD
